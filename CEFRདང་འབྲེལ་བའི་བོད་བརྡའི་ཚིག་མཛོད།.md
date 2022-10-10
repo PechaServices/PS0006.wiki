@@ -37,4 +37,4 @@
 1. critical remarks-དཔྱད་གཏམ་སླེལ། གནད་འགག་འགྲེལ་བརྗོད།
 1. frame-སྤེལ་
 1. contribute-ལེགས་སྐྱེས།
-
+1. Propositional precision-འགྲོ་སྟངས་རན་པ་ཞིག།/གྲོས་གཞི་གནད་ལ་འཁེལ་བ།
