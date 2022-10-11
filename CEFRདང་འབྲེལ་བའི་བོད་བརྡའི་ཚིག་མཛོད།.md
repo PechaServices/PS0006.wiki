@@ -68,7 +68,7 @@
 1. abstract concept  ལྟ་ཚུལ་སྙིང་བསྡུས།
 1. implications   ᫡གས་ཀྱི་གོ་བ།  ཤུགས་བསྟན།
 1. interest   དགའ་མོས། དགའ་ཕྱོགས། 
-1. podcasts  པོ་བསྒྲགས།
+1. podcasts  པོ་བསྒྲགས།/ སྒྲ་འཇུག 
 1. convey བརྒྱུད་སྤྲོད།
 1. information  གནས་ཚུལ། བསམ་ཚུལ། རྒྱབ་ལྗོངས། 
 1. their field of interest ᨮᨕᩏ་᫄ᨕའི་ཆེད་ལས་ཀྱི་
@@ -80,3 +80,4 @@
 1. articulation ཚིག་མཚམས། བཅད་མཚམས།
 1. immediate interest གནས་སྐབས་ཀྱི་དགའ་མོས། གནས་སྐབས་ཀྱི་དགའ་ཕྱོགས། 
 1. collaborative process མཉམ་ལས་ཀྱི་རྒྱུད་རིམ།
+1. message ཆ་འཕྲིན། བརྡ་ལན། བརྡ་འཕྲིན།
