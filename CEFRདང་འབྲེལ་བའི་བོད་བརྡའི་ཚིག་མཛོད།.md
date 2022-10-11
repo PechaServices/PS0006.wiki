@@ -75,7 +75,7 @@ their field of interest ᨮᨕᩏ་᫄ᨕའི་ཆེད་ལས་ཀྱ�
 lecture གཏམ་བཤད།
 articulated   སྒྲ་དག་གསལ་གསུམ་གྱི་སྒོ་ནས། གསལ་ཁ་དོད་པོ།
 academic རིག་གཞུང་ཚབ་ལ་ཤེས་ཡོན་སློབ་སྦྱོང་་་ཡག་ས་རེད།
-formal correspondence དངོས་གཞིའི་འཕྲིན་ཡིག་ལས། གཞུང་འབྲེལ་གཏོང་ཡིག་ཡག་ས་རེད།
+formal correspondence གཞུང་འབྲེལ་གཏོང་ཡིག
 instructions བཀོད་བྱུས། ལམ་སྟོན།
 articulation ཚིག་མཚམས། བཅད་མཚམས།
 immediate interest གནས་སྐབས་ཀྱི་དགའ་མོས། གནས་སྐབས་ཀྱི་དགའ་ཕྱོགས། 
