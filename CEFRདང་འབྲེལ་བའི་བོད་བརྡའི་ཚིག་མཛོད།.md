@@ -78,9 +78,9 @@
 1. collaborative process-མཉམ་ལས་ཀྱི་རྒྱུད་རིམ།
 1. message-ཆ་འཕྲིན། བརྡ་ལན། བརྡ་འཕྲིན། འཕྲིན། འཕྲིན་ཐུང་། ལན།
 1. ground rules-གཞི་རྩའི་སྒྲིག་གཞི། རྨང་གཞིའི་སྒྲིག་འཛུགས།
-1. alternative-ཐབས་ལམ་གཞན གདམ་ཀ་གཞན། 
-1.feedback-བསམ་འཆར། བསལ་ཚུལ། 
-1.an isolated word-ཚིག་རྐྱང་པ།
-1.oral texts ᩏᨵ་ཐོག་རྩོམ་ཡིག 
-1.non-verbal signal ལྐུགས་བརྡ། ངག་ཐོག་མིན་པའི་བརྡ།
+1. alternative-ཐབས་ལམ་གཞན གདམ་ཀ་གཞན།
+1. feedback-བསམ་འཆར། བསལ་ཚུལ།
+1. an isolated word-ཚིག་རྐྱང་པ།
+1. oral texts ᩏᨵ་ཐོག་རྩོམ་ཡིག 
+1. non-verbal signal ལྐུགས་བརྡ། ངག་ཐོག་མིན་པའི་བརྡ།
 1.verbal signal ᩏᨵ་ཐོག་བརྡ། ངག་བརྡ། 
