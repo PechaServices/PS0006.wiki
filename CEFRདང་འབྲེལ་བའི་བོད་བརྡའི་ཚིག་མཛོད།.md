@@ -82,4 +82,4 @@
 1. an isolated word-ཚིག་རྐྱང་པ།
 1. oral texts ᩏᨵ་ཐོག་རྩོམ་ཡིག 
 1. non-verbal signal ལྐུགས་བརྡ། ངག་ཐོག་མིན་པའི་བརྡ།
-1.verbal signal ᩏᨵ་ཐོག་བརྡ། ངག་བརྡ། 
+1. verbal signal ᩏᨵ་ཐོག་བརྡ། ངག་བརྡ། 
