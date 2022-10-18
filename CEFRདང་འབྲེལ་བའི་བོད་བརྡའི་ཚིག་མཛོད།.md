@@ -117,7 +117,7 @@
 1. vocabulary-ཐ་སྙད། བརྡ་ཆད། ཚིག།
 1. relevant-ངེས་ཅན། འབྲེལ་ཡོད། 
 1. systematically developed presentation- གོ་རིམ་ལྡན་པའི་སྒོ་ནས་སྤྱན་བསྟར།
-1. 
+1. readily grasp- ཐོགས་པ་མེད་པ། དཀའ་ངལ་མེད་པ། དོགས་པ་མེད་པ།
 
 
 
