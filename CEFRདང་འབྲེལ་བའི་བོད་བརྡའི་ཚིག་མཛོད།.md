@@ -121,6 +121,7 @@
 1. smoth flow of language-སྐད་ཡིག་སོབ་སོབ།
 1. spontanoeously རང་འགུལ།
 1. conceptually difficult subject ལྟ་ཚུལ།་བསམ་བློ།་
+1. noticeably མཐོང་བ། 
 
 
 
