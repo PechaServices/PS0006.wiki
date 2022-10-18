@@ -113,6 +113,8 @@
 1. smoothly flowing- འཇམ་ཤ་དོད་པོ་
 1. creatively -མཐུན་པ། 
 1. circumloction-སྐོར་གཏམ།
+1.structure-སྒྲོམ་གཞི།་
+1. vocabulary-ཐ་སྙད། བརྡ་ཆད། ཚིག།
 
 
 
