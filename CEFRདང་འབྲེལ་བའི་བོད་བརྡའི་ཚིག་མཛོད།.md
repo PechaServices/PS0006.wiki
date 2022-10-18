@@ -120,6 +120,7 @@
 1. readily grasp- ཐོགས་པ་མེད་པ། དཀའ་ངལ་མེད་པ། དོགས་པ་མེད་པ།
 1. smoth flow of language-སྐད་ཡིག་སོབ་སོབ།
 1. spontanoeously རང་འགུལ།
+1. conceptually difficult subject ལྟ་ཚུལ།་བསམ་བློ།་
 
 
 
