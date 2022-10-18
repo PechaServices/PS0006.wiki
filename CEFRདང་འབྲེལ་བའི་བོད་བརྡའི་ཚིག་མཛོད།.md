@@ -122,7 +122,12 @@
 1. spontanoeously རང་འགུལ།
 1. conceptually difficult subject ལྟ་ཚུལ།་བསམ་བློ།་
 1. noticeably མཐོང་བ། 
-
+1. audio - སྒྲ་/
+1. recordings- སྒྲ་འཇུག་/བསྡུ་འཇུག་/
+1. audio recording - སྒྲ་འཇུག
+1. video recording- བརྙན་འཇུག
+1. media-བརྒྱུད་ལམ།/སྨྱན་སྦྱོར་
+1. audio media- སྒྲ་ཕབ་བརྒྱུད་ལམ།/
 
 
 
