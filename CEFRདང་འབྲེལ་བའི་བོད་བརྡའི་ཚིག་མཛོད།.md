@@ -115,6 +115,8 @@
 1. circumloction-སྐོར་གཏམ།
 1.structure-སྒྲོམ་གཞི།་
 1. vocabulary-ཐ་སྙད། བརྡ་ཆད། ཚིག།
+1. relevant-ངེས་ཅན། འབྲེལ་ཡོད། 
+1. systematically developed presentation- གོ་རིམ་ལྡན་པའི་སྒོ་ནས་སྤྱན་བསྟར།
 
 
 
