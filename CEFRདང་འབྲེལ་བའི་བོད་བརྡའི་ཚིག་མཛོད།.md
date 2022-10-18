@@ -111,8 +111,8 @@
 1. signal - བརྡ། 
 1. can signal - བརྡ་སྟོན་ཐུབ།/བརྡ་སྤྲོད་ཐུབ།/ར་སྤྲོད་ཐུབ།
 1. smoothly flowing- འཇམ་ཤ་དོད་པོ་
-1. creatively མཐུན་པ། 
-1. 
+1. creatively -མཐུན་པ། 
+1. circumloction-སྐོར་གཏམ།
 
 
 
