@@ -141,14 +141,14 @@
 1. explicit- ཁ་གསལ་པོ་/དངོས་བསྟན་/དངོས་སུ་བསྟོན་པ་/མངོན་གསལ་དོད་པོ་
 1. talks- གཏམ་བཤད། ལབ་གླེང་།
 1. lecture-གསུང་བཤད་/འཆད་ཁྲིད།
-1. fellow
-1. handout 
-1. slide
-1. monologue
-1. outline-
-1. demonstration
-1. predictable
-1. delivery
+1. fellow-རྗེས་མཐུད།
+1. handout-དེབ་ཆུང་།
+1. slide-ཕིང་ཤོག 
+1. monologue-རྐྱང་བཤད། 
+1. outline-རགས་ཟིན། 
+1. demonstration-གསལ་བཤད། 
+1. predictable-མངོན་དཔག
+1. delivery-སྐད་ཆ། 
 
 
 
