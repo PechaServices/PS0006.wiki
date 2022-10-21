@@ -142,7 +142,8 @@
 1. talks- གཏམ་བཤད། ལབ་གླེང་།
 1. lecture-གསུང་བཤད་/འཆད་ཁྲིད།
 1. fellow
-
+1. handout 
+1. slide
 
 
 
