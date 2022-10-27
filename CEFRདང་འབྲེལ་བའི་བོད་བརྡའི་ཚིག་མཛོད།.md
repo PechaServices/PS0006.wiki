@@ -150,7 +150,9 @@
 1. demonstration-གསལ་བཤད། དཔེ་སྟོན། རྔམ་སྟོན། འགྲེལ་བརྗོད། མིག་སྟོན། ལག་སྟོན། 
 1. predictable-མངོན་དཔག་ཐུབ་པ། ཚོད་དཔག་ཐུབ་པའི། 
 1. delivery-སྐད་ཆ། སྐྱེལ་བ། 
-1. extended(discourse,talks)- རྒྱ་ཆེ། རྒྱུན་རིང་པོ། ཁྱབ་ཆེན་པོ། 
-
+1. extended(discourse,talks)- རྒྱ་ཆེ། རྒྱུན་རིང་པོ། ཁྱབ་ཆེན་པོ།
+1. degrees of emotion
+1. make and respond to invitations
+1.abstract and concrete topics
 
 
