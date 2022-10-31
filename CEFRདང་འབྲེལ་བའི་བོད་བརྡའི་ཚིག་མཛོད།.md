@@ -154,7 +154,7 @@
 1. extended(discourse,talks)-རྒྱ་ཆེ།/རྒྱུན་རིང་པོ།/ཁྱབ་ཆེན་པོ།
 1. degrees of emotion-ཚོར་བ།/ཚོར་བ་སྣ་མང་།/ཚོར་བའི་རིམ་པ། 
 1. make and respond to invitations-མགྲོན་བརྡ་གཏོང་ཐུབ་པ་དང་ཁས་ལེན་བྱེད་ཐུབ་པ། /ཡིག་ལན་འབྲི་ཐུབ་པ། 
-
+1. informational texts ᨵ᪄ས་ཚུལ་མཁོ་སྤྲོད་ཀྱི་ཡི་གེ
 
 
 
